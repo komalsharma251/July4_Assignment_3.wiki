@@ -1,0 +1,1 @@
+&copy; 2025 website generator, all rights reserved.
